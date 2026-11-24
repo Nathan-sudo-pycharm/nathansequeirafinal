@@ -101,7 +101,7 @@ export default function Hero({ lang }: Props) {
     return () => clearInterval(typeInterval)
   }, [roleIndex, lang])
 
-  const location = lang === 'en' ? 'MANGALURU, IN → ANYWHERE' : 'MANGALURU, IN → ÜBERALL'
+  const location = lang === 'en' ? 'FULDA, DE → ANYWHERE' : 'Fulda, DE → ÜBERALL'
   const scroll = lang === 'en' ? 'SCROLL' : 'SCROLLEN'
 
   return (

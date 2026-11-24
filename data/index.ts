@@ -131,12 +131,12 @@ export const experience = [
 // ── ABOUT ───────────────────────────────────
 export const about = {
 para1: {
-  en: 'I have 1.5 years of professional experience in infrastructure and network operations, and I build AI-integrated backend systems independently - RAG pipelines, distributed messaging, async services. Based in Mangaluru, open to remote roles and relocation to Germany.',
-  de: 'Ich verfüge über 1,5 Jahre Berufserfahrung in Infrastruktur und Netzwerkbetrieb und entwickle eigenständig KI-integrierte Backend-Systeme - RAG-Pipelines, verteiltes Messaging, asynchrone Dienste. Standort Mangaluru, offen für Remote-Stellen und Umzug nach Deutschland.',
+  en: 'I have over a year of professional experience in infrastructure and network operations, and I build AI-integrated backend systems on my own: RAG pipelines, distributed messaging, async services. Based in Fulda, Germany, and open to remote and working student roles.',
+  de: 'Ich habe über ein Jahr Berufserfahrung im Bereich Infrastruktur und Netzwerkbetrieb und entwickle eigenständig KI-integrierte Backend-Systeme: RAG-Pipelines, verteilte Messaging-Systeme, asynchrone Services. Ich lebe in Fulda und suche Remote-Stellen und Werkstudentenstellen.',
 },
   para2: {
-    en: 'I am currently preparing for a Master\'s program in Germany (WS 2026/27) and am open to remote roles and European opportunities. Based in Mangaluru, India — working with teams worldwide.',
-    de: 'Aktuell bereite ich mich auf ein Masterstudium in Deutschland (WS 2026/27) vor und bin offen für Remote-Positionen und europäische Möglichkeiten. Standort Mangaluru, Indien — Zusammenarbeit mit Teams weltweit.',
+    en: 'I\'m currently doing my Master\'s in Global Software Development at Hochschule Fulda.',
+    de: 'Ich studiere seit Oktober 2026 im Master Global Software Development an der Hochschule Fulda. Ich bin offen für Werkstudentenstellen, Remote-Arbeit und Möglichkeiten in ganz Europa.',
   },
   stackLabel: { en: 'STACK', de: 'TECHNOLOGIEN' },
 }
@@ -148,8 +148,8 @@ export const contact = {
   github: 'https://github.com/Nathan-sudo-pycharm',
   linkedin: 'https://www.linkedin.com/in/nathan-sequeira-941736255/',
   availability: {
-    en: 'AVAILABLE FOR REMOTE ROLES · FREELANCE · GERMANY RELOCATION',
-    de: 'VERFÜGBAR FÜR REMOTE-POSITIONEN · FREELANCE · UMZUG NACH DEUTSCHLAND',
+    en: 'BASED IN GERMANY · OPEN TO WORKING STUDENT ROLES · REMOTE',
+    de: 'WOHNHAFT IN DEUTSCHLAND · OFFEN FÜR WERKSTUDENTENSTELLEN · REMOTE',
   },
   cvLabel: { en: 'DOWNLOAD CV (PDF)', de: 'LEBENSLAUF HERUNTERLADEN (PDF)' },
 }
